@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GuitarLab</title>
+  <meta name="description" content="Accordatore, metronomo, basi ritmiche, accordi e ritmiche, scale per chitarra elettrica e acustica">
+  <meta name="theme-color" content="#121419">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+  <!-- iOS -->
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GuitarLab">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="btn-back" aria-label="Indietro" hidden>
+      <svg viewBox="0 0 24 24" width="24" height="24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="titles">
+      <h1 id="page-title">GuitarLab</h1>
+      <p class="brand"><b>GuitarLab</b> · Sviluppato da Flavio Rossoni</p>
+    </div>
+    <button class="icon-btn" id="btn-settings" aria-label="Impostazioni">
+      <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.3 7.3 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.3 7.3 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.3 7.3 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.3 7.3 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>
+    </button>
+  </header>
+
+  <main id="pages"></main>
+
+  <nav class="tabbar" id="tabbar"></nav>
+
+  <dialog id="settings-dialog">
+    <form method="dialog" class="settings">
+      <h2>Impostazioni</h2>
+      <label>Nomi delle note
+        <select id="set-notation">
+          <option value="it">Italiana (Do Re Mi)</option>
+          <option value="en">Anglosassone (C D E)</option>
+        </select>
+      </label>
+      <label>Accordatura dello strumento
+        <select id="set-tuning"></select>
+      </label>
+      <label><span>Riferimento La4: <b id="set-a4-val">440</b> Hz</span>
+        <input type="range" id="set-a4" min="430" max="450" step="1">
+      </label>
+      <label>Volume generale
+        <input type="range" id="set-volume" min="0" max="1" step="0.01">
+      </label>
+      <p class="hint">Su iPhone, se non senti nulla, controlla l'interruttore silenzioso e il volume.</p>
+      <p class="hint" id="install-hint"></p>
+      <button class="btn primary" value="close">Chiudi</button>
+      <p class="credit">Sviluppato da Flavio Rossoni</p>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
