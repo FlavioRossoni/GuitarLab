@@ -319,7 +319,7 @@ details.add-manual summary { cursor: pointer; color: var(--accent2); font-weight
 .brand b { color: var(--accent); font-weight: 800; }
 
 /* ---------- invito all'installazione ---------- */
-#install-banner {
+#install-banner, #update-banner {
   position: fixed; left: 10px; right: 10px; z-index: 8;
   bottom: calc(var(--tabh) + var(--safe-b) + 10px);
   max-width: 520px; margin: 0 auto;
@@ -374,3 +374,12 @@ details.add-manual summary { cursor: pointer; color: var(--accent2); font-weight
 .dict-diagram { flex: 0 0 auto; }
 .dict-side { display: grid; gap: 6px; }
 .dict-side .row > * { flex: 0 0 auto; }
+
+/* ---------- versione e aggiornamenti ---------- */
+#update-banner { z-index: 9; }
+.app-version {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  font-size: .85rem; color: var(--muted); padding-top: 12px; border-top: 1px solid var(--line);
+}
+.app-version b { color: var(--text); font-variant-numeric: tabular-nums; }
+.app-version .btn { min-height: 38px; padding: 6px 14px; font-size: .85rem; }

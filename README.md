@@ -29,7 +29,11 @@ GuitarLab e BassLab possono stare sullo stesso account GitHub: dati e file salva
 
 ## Aggiornare l'app
 
-Dopo ogni modifica, apri `sw.js` e incrementa `VERSION` (es. `guitarlab-v2`).
+1. Dopo ogni modifica, apri `sw.js` e aumenta il numero in `VERSION` (es. da `guitarlab-v2` a `guitarlab-v3`). Senza questo cambio i telefoni continuano a usare la versione che hanno già.
+2. Carica i file su GitHub e aspetta che la pubblicazione finisca (spunta verde nella scheda **Actions**).
+3. Chi apre l'app con internet scarica la nuova versione in sottofondo e vede il riquadro **Nuova versione disponibile**: toccando **Aggiorna** l'app si riavvia già aggiornata. Se tocca **Più tardi**, la nuova versione parte alla prossima riapertura dell'app.
+
+Il numero di versione si vede in **⚙️ Impostazioni → Versione dell'app**; il pulsante **Cerca aggiornamenti** controlla subito se ce n'è una nuova. Diario, impostazioni e registrazioni non vengono toccati dagli aggiornamenti.
 
 ## Struttura del progetto
 
